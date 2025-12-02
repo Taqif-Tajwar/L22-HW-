@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sum of Arguments</title>
+</head>
+<body>
+    <center>
+        <h1>Sum of arguments</h1>
+        <br>
+        <p id="numbers"></p>
+        <br>
+        <p id="sum"></p>
+        <br>
+        <script>
+            var element = {
+                firstNum: 3,
+                secondNum: 6,
+                thirdNum: 8,
+                forthNum: 2,
+                fifthNum: 9
+            };
+            document.getElementById("numbers").innerHTML = "Numbers are " + element.firstNum + " ," + element.secondNum + " ," + element.thirdNum + " ," + element.forthNum + " ," + element.fifthNum;
+
+            document.getElementById("sum").innerHTML = "Sum is " + (element.firstNum + element.secondNum + element.thirdNum + element.forthNum + element.fifthNum);
+        </script>
+    </center>
+</body>
+</html>
